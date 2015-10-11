@@ -2,26 +2,34 @@ Welcome to the PSRES wiki!
 
 This is the powershell module for RES Workspace Manager / Powerfuse
 
-* Add-RESServerToServerGroup
-* Disable-RESTracing
-* Enable-RESTracing
-* Get-RESApps
-* Get-RESDBInfo
-* Get-RESGlobalAuthorised
-* Get-RESInstallDir
-* Get-RESLocalCachePath
-* Get-RESMappings
-* Get-RESPowerzones
-* Get-RESPowerzoneName
-* Get-RESPrinters
-* Get-RESRegistryPath
-* Get-RESRegs
-* Get-RESServerGroups
-* Get-RESServerGroupServers
-* Get-RESSubst
-* Get-RESVars
-* Get-RESVersion
-* Get-RESWorkspaces
-* Get-RESWorkspaceName
-* Remove-RESServerFromServerGroup
-* Update-RESLocalCache
+RES powershell module
+
+Add-RESServerToServerGroup
+Convert-RESGuidToPowerzone
+Convert-RESGuidToWorkspace
+Disable-RESTracing
+Enable-RESTracing
+Get-RESAppMenus
+Get-RESApps
+Get-RESDBInfo
+Get-RESFolderSync
+Get-RESGlobalAuthorised
+Get-RESGlobalAuthorisedConnections
+Get-RESInstallDir
+Get-RESLocalCachePath
+Get-RESMappings
+Get-RESMenuPath
+Get-RESObjectsPath
+Get-RESPowerzones
+Get-RESPrinters
+Get-RESRegistryPath
+Get-RESRegs
+Get-RESServerGroups
+Get-RESSubst
+Get-RESTasks
+Get-RESVars
+Get-RESVersion
+Get-RESWorkspaces
+Remove-RESServerFromServerGroup
+Update-RESLocalCache
+Get-RESServerGroupServers
